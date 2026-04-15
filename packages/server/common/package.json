@@ -21,7 +21,7 @@
     "bullmq-otel": "1.0.1",
     "clear-module": "4.1.2",
     "dayjs": "1.11.9",
-    "fastify": "5.7.3",
+    "fastify": "5.8.5",
     "ioredis": "5.4.1",
     "pino": "10.1.0",
     "pino-loki": "2.1.3",
